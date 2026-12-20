@@ -24,7 +24,8 @@ namespace ONLINE_SHOPPING_CENTER.PRODUCT
 
         public void AddProduct(string name, int price, int warranty, float discount, int delivery)
         {
-            _products.Add(new productModel(name, price, warranty, discount, delivery));
+            productModel p = new productModel(name, price, warranty, discount, delivery);
+            _products.Add(p);
             _repository.SaveProducts(_products);
         }
 

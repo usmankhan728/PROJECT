@@ -1,0 +1,7 @@
+D:\semester 2\OOPs\C# PROJECT\AstroShop\AstroShop\bin\Debug\AstroShop.exe.config
+D:\semester 2\OOPs\C# PROJECT\AstroShop\AstroShop\bin\Debug\AstroShop.exe
+D:\semester 2\OOPs\C# PROJECT\AstroShop\AstroShop\bin\Debug\AstroShop.pdb
+D:\semester 2\OOPs\C# PROJECT\AstroShop\AstroShop\obj\Debug\AstroShop.csproj.AssemblyReference.cache
+D:\semester 2\OOPs\C# PROJECT\AstroShop\AstroShop\obj\Debug\AstroShop.csproj.CoreCompileInputs.cache
+D:\semester 2\OOPs\C# PROJECT\AstroShop\AstroShop\obj\Debug\AstroShop.exe
+D:\semester 2\OOPs\C# PROJECT\AstroShop\AstroShop\obj\Debug\AstroShop.pdb

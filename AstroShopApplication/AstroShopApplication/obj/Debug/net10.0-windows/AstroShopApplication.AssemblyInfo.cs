@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AstroShopApplication")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+86c018de2dcdaa0fee2161e0fee7dd8ee9f2bcb5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8ab18a989bb96919908363eb744df1691b381f86")]
 [assembly: System.Reflection.AssemblyProductAttribute("AstroShopApplication")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AstroShopApplication")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

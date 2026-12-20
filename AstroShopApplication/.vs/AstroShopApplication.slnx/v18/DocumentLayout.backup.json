@@ -3,7 +3,27 @@
   "WorkspaceRootPath": "D:\\semester 2\\OOPs\\C# PROJECT\\AstroShopApplication\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5C08DEA1-A928-A143-D4C0-24E617D7994E}|AstroShopApplication\\AstroShopApplication.csproj|d:\\semester 2\\oops\\c# project\\astroshopapplication\\astroshopapplication\\forms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{5C08DEA1-A928-A143-D4C0-24E617D7994E}|AstroShopApplication\\AstroShopApplication.csproj|d:\\semester 2\\oops\\c# project\\astroshopapplication\\astroshopapplication\\admin\\adminmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C08DEA1-A928-A143-D4C0-24E617D7994E}|AstroShopApplication\\AstroShopApplication.csproj|solutionrelative:astroshopapplication\\admin\\adminmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C08DEA1-A928-A143-D4C0-24E617D7994E}|AstroShopApplication\\AstroShopApplication.csproj|d:\\semester 2\\oops\\c# project\\astroshopapplication\\astroshopapplication\\forms\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C08DEA1-A928-A143-D4C0-24E617D7994E}|AstroShopApplication\\AstroShopApplication.csproj|solutionrelative:astroshopapplication\\forms\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C08DEA1-A928-A143-D4C0-24E617D7994E}|AstroShopApplication\\AstroShopApplication.csproj|D:\\semester 2\\OOPs\\C# PROJECT\\AstroShopApplication\\astroshopapplication\\forms\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5C08DEA1-A928-A143-D4C0-24E617D7994E}|AstroShopApplication\\AstroShopApplication.csproj|solutionrelative:astroshopapplication\\forms\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C08DEA1-A928-A143-D4C0-24E617D7994E}|AstroShopApplication\\AstroShopApplication.csproj|d:\\semester 2\\oops\\c# project\\astroshopapplication\\astroshopapplication\\forms\\adminform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C08DEA1-A928-A143-D4C0-24E617D7994E}|AstroShopApplication\\AstroShopApplication.csproj|solutionrelative:astroshopapplication\\forms\\adminform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C08DEA1-A928-A143-D4C0-24E617D7994E}|AstroShopApplication\\AstroShopApplication.csproj|d:\\semester 2\\oops\\c# project\\astroshopapplication\\astroshopapplication\\forms\\customerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C08DEA1-A928-A143-D4C0-24E617D7994E}|AstroShopApplication\\AstroShopApplication.csproj|solutionrelative:astroshopapplication\\forms\\customerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C08DEA1-A928-A143-D4C0-24E617D7994E}|AstroShopApplication\\AstroShopApplication.csproj|D:\\semester 2\\OOPs\\C# PROJECT\\AstroShopApplication\\astroshopapplication\\forms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{5C08DEA1-A928-A143-D4C0-24E617D7994E}|AstroShopApplication\\AstroShopApplication.csproj|solutionrelative:astroshopapplication\\forms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
@@ -17,10 +37,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{5C08DEA1-A928-A143-D4C0-24E617D7994E}|AstroShopApplication\\AstroShopApplication.csproj|d:\\semester 2\\oops\\c# project\\astroshopapplication\\astroshopapplication\\customer\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5C08DEA1-A928-A143-D4C0-24E617D7994E}|AstroShopApplication\\AstroShopApplication.csproj|solutionrelative:astroshopapplication\\customer\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5C08DEA1-A928-A143-D4C0-24E617D7994E}|AstroShopApplication\\AstroShopApplication.csproj|d:\\semester 2\\oops\\c# project\\astroshopapplication\\astroshopapplication\\forms\\customerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C08DEA1-A928-A143-D4C0-24E617D7994E}|AstroShopApplication\\AstroShopApplication.csproj|solutionrelative:astroshopapplication\\forms\\customerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -35,14 +51,62 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "AdminModel.cs",
+              "DocumentMoniker": "D:\\semester 2\\OOPs\\C# PROJECT\\AstroShopApplication\\AstroShopApplication\\Admin\\AdminModel.cs",
+              "RelativeDocumentMoniker": "AstroShopApplication\\Admin\\AdminModel.cs",
+              "ToolTip": "D:\\semester 2\\OOPs\\C# PROJECT\\AstroShopApplication\\AstroShopApplication\\Admin\\AdminModel.cs",
+              "RelativeToolTip": "AstroShopApplication\\Admin\\AdminModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T18:02:57.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminForm.Designer.cs",
+              "DocumentMoniker": "D:\\semester 2\\OOPs\\C# PROJECT\\AstroShopApplication\\AstroShopApplication\\Forms\\AdminForm.Designer.cs",
+              "RelativeDocumentMoniker": "AstroShopApplication\\Forms\\AdminForm.Designer.cs",
+              "ToolTip": "D:\\semester 2\\OOPs\\C# PROJECT\\AstroShopApplication\\AstroShopApplication\\Forms\\AdminForm.Designer.cs",
+              "RelativeToolTip": "AstroShopApplication\\Forms\\AdminForm.Designer.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:15:27.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminForm.cs",
+              "DocumentMoniker": "D:\\semester 2\\OOPs\\C# PROJECT\\AstroShopApplication\\AstroShopApplication\\Forms\\AdminForm.cs",
+              "RelativeDocumentMoniker": "AstroShopApplication\\Forms\\AdminForm.cs",
+              "ToolTip": "D:\\semester 2\\OOPs\\C# PROJECT\\AstroShopApplication\\AstroShopApplication\\Forms\\AdminForm.cs",
+              "RelativeToolTip": "AstroShopApplication\\Forms\\AdminForm.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAwwCIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:15:01.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminForm.cs [Design]",
+              "DocumentMoniker": "D:\\semester 2\\OOPs\\C# PROJECT\\AstroShopApplication\\AstroShopApplication\\Forms\\AdminForm.cs",
+              "RelativeDocumentMoniker": "AstroShopApplication\\Forms\\AdminForm.cs",
+              "ToolTip": "D:\\semester 2\\OOPs\\C# PROJECT\\AstroShopApplication\\AstroShopApplication\\Forms\\AdminForm.cs [Design]",
+              "RelativeToolTip": "AstroShopApplication\\Forms\\AdminForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:14:44.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "D:\\semester 2\\OOPs\\C# PROJECT\\AstroShopApplication\\AstroShopApplication\\Forms\\Form1.cs",
               "RelativeDocumentMoniker": "AstroShopApplication\\Forms\\Form1.cs",
               "ToolTip": "D:\\semester 2\\OOPs\\C# PROJECT\\AstroShopApplication\\AstroShopApplication\\Forms\\Form1.cs [Design]",
               "RelativeToolTip": "AstroShopApplication\\Forms\\Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T11:15:57.566Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-12-06T11:15:57.566Z"
             },
             {
               "$type": "Document",
@@ -52,13 +116,13 @@
               "RelativeDocumentMoniker": "AstroShopApplication\\Forms\\CustomerForm.Designer.cs",
               "ToolTip": "D:\\semester 2\\OOPs\\C# PROJECT\\AstroShopApplication\\AstroShopApplication\\Forms\\CustomerForm.Designer.cs",
               "RelativeToolTip": "AstroShopApplication\\Forms\\CustomerForm.Designer.cs",
-              "ViewState": "AgIAAHAAAAAAAAAAAAAmwG8BAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAmwG8BAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-06T09:48:12.087Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "CustomerService.cs",
               "DocumentMoniker": "D:\\semester 2\\OOPs\\C# PROJECT\\AstroShopApplication\\AstroShopApplication\\Customer\\CustomerService.cs",
               "RelativeDocumentMoniker": "AstroShopApplication\\Customer\\CustomerService.cs",
@@ -70,7 +134,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
               "Title": "CustomerForm.cs",
               "DocumentMoniker": "D:\\semester 2\\OOPs\\C# PROJECT\\AstroShopApplication\\AstroShopApplication\\Forms\\CustomerForm.cs",
               "RelativeDocumentMoniker": "AstroShopApplication\\Forms\\CustomerForm.cs",
@@ -83,7 +147,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
               "Title": "CustomerForm.cs [Design]",
               "DocumentMoniker": "D:\\semester 2\\OOPs\\C# PROJECT\\AstroShopApplication\\AstroShopApplication\\Forms\\CustomerForm.cs",
               "RelativeDocumentMoniker": "AstroShopApplication\\Forms\\CustomerForm.cs",
